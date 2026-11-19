@@ -23,7 +23,7 @@ test('portfolio routes and aliases have compiled entry points', () => {
   const homepage = readFileSync(join(output, 'index.html'), 'utf8');
   assert.match(homepage, /src="\/assets\/[^"\s]+\.js"/);
   assert.doesNotMatch(homepage, /src="[^"]+\.tsx"/);
-  for (const route of ['work', 'studio', 'photography', 'paintings', 'about', 'design-system']) {
+  for (const route of ['work', 'loop', 'studio', 'photography', 'paintings', 'about', 'design-system']) {
     assert.equal(readFileSync(join(output, route, 'index.html'), 'utf8'), homepage, route);
   }
   assert.ok(existsSync(join(output, 'wishlist/index.html')));

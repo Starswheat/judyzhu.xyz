@@ -1,8 +1,8 @@
 import { GithubLogo } from '@phosphor-icons/react';
-import { BakeryPlate, WishlistPlate } from '../components/ProjectPlates';
+import { BakeryPlate, LoopPlate, WishlistPlate } from '../components/ProjectPlates';
 import { projects, site } from '../content';
 
-const plates = { bakery: <BakeryPlate />, wishlist: <WishlistPlate /> };
+const plates = { bakery: <BakeryPlate />, wishlist: <WishlistPlate />, loop: <LoopPlate /> };
 
 export default function Work() {
   return <>

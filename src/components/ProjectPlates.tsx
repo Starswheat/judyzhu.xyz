@@ -1,8 +1,13 @@
 // Project thumbnails drawn from one system: a dark wall, one opening with a lit
 // reveal, a line drawing seen through it, and a single gold seal.
-// The two subjects are 星 and 颖: a star to wish on, and an ear of wheat.
+// The first two subjects are 星 and 颖: a star to wish on, and an ear of wheat.
+// The third is a pocket score: eight beats of click, hum, crackle and silence.
 const VIEW = { viewBox: '0 0 600 400', preserveAspectRatio: 'xMidYMid slice', 'aria-hidden': true, focusable: false } as const;
 const HEXAGON = '496,196 428,313.8 292,313.8 224,196 292,78.2 428,78.2';
+const OCTAGON = '478.3,245 409,314.3 311,314.3 241.7,245 241.7,147 311,77.7 409,77.7 478.3,147';
+const TICKS = [[360, 122, 360, 108], [412.3, 143.7, 422.2, 133.8], [434, 196, 448, 196], [412.3, 248.3, 422.2, 258.2], [360, 270, 360, 284], [307.7, 248.3, 297.8, 258.2], [286, 196, 272, 196], [307.7, 143.7, 297.8, 133.8]] as const;
+const CLICKS = [[416.6, 252.6], [280, 196]] as const;
+const CRACKLE = [[445.8, 202], [440.8, 210.2], [434, 217.2], [427.2, 224.5], [429.1, 234.3], [421.8, 239.3], [444.3, 215.5], [431.2, 240.5]] as const;
 const STARS = [[286, 262], [322, 226], [366, 244], [398, 198], [446, 216]] as const;
 const STEM = [[352, 326], [356, 230], [380, 112]] as const;
 
@@ -54,5 +59,24 @@ export function WishlistPlate() {
       <circle className="plate-seal" cx="386" cy="134" r="6.5" />
     </g>
     <polygon className="plate-edge" points={HEXAGON} />
+  </svg>;
+}
+
+// An eight-sided window. Through it, the loop drawn as a ring, with the downbeat in gold.
+export function LoopPlate() {
+  return <svg className="plate" {...VIEW}>
+    <defs><WallLight id="plate-loop-light" /><clipPath id="plate-loop-gate"><polygon points={OCTAGON} /></clipPath></defs>
+    <rect width="600" height="400" fill="url(#plate-loop-light)" />
+    <polygon className="plate-reveal" points={OCTAGON} />
+    <g clipPath="url(#plate-loop-gate)">
+      <polygon className="plate-opening" points={OCTAGON} transform="translate(8 8)" />
+      <circle className="plate-thread" cx="360" cy="196" r="80" />
+      {TICKS.map(([x1, y1, x2, y2]) => <line className="plate-thread" key={`tick-${x2}-${y2}`} x1={x1} y1={y1} x2={x2} y2={y2} />)}
+      <path className="plate-dot" d="M360 279A83 83 0 0 1 279.5 216.1L285.3 214.6A77 77 0 0 0 360 273Z" />
+      {CRACKLE.map(([x, y]) => <circle className="plate-dot" key={`crackle-${x}-${y}`} cx={x} cy={y} r="1.3" />)}
+      {CLICKS.map(([x, y]) => <circle className="plate-dot" key={`click-${x}-${y}`} cx={x} cy={y} r="4" />)}
+      <circle className="plate-seal" cx="360" cy="116" r="6.5" />
+    </g>
+    <polygon className="plate-edge" points={OCTAGON} />
   </svg>;
 }

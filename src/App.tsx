@@ -1,17 +1,19 @@
 import { useEffect } from 'react';
 import { Link, Route, Routes, useLocation } from 'react-router-dom';
-import { elsewhere, site } from './content';
+import { elsewhere, loop, site } from './content';
 import ThemeToggle from './components/ThemeToggle';
 import About from './pages/About';
 import DesignSystem from './pages/DesignSystem';
 import Paintings from './pages/Paintings';
 import Work from './pages/Work';
+import Loop from './pages/Loop';
 
 // Every path the site answers to. Older paths stay as aliases so no link breaks.
 // The build writes a static entry for each one in scripts/prepare-portfolio.mjs.
 const routes = [
   { path: '/', screen: 'Work', element: <Work /> },
   { path: '/work', screen: 'Work', element: <Work /> },
+  { path: '/loop', screen: 'Loop', element: <Loop /> },
   { path: '/paintings', screen: 'Paintings', element: <Paintings /> },
   { path: '/studio', screen: 'Paintings', element: <Paintings /> },
   { path: '/photography', screen: 'Paintings', element: <Paintings /> },
@@ -40,9 +42,9 @@ export default function App() {
     <div className="shell">
       <header className="header">
         <Link className="header-name" to="/">{site.name}</Link>
-        <nav className="nav" aria-label="Main">
+        {screen !== 'Loop' && <nav className="nav" aria-label="Main">
           {nav.map(([label, to]) => <Link key={to} to={to} aria-current={screen === label ? 'page' : undefined}>{label}</Link>)}
-        </nav>
+        </nav>}
         <ThemeToggle />
       </header>
       <main id="main" tabIndex={-1}>
@@ -52,10 +54,10 @@ export default function App() {
         </Routes>
       </main>
       <footer className="footer">
-        <nav aria-label="Elsewhere">
+        {screen === 'Loop' ? <a href={loop.sourceUrl} target="_blank" rel="noreferrer">{loop.source}</a> : <nav aria-label="Elsewhere">
           {elsewhere.map(link => <a key={link.label} href={link.href} target="_blank" rel="noreferrer">{link.label}</a>)}
           <Link to="/design-system">Design system</Link>
-        </nav>
+        </nav>}
       </footer>
     </div>
   </>;

@@ -14,7 +14,7 @@ try {
 }
 
 const html = await readFile(resolve(output, 'index.html'), 'utf8');
-for (const route of ['work', 'studio', 'photography', 'paintings', 'about', 'design-system']) {
+for (const route of ['work', 'loop', 'studio', 'photography', 'paintings', 'about', 'design-system']) {
   await mkdir(resolve(output, route), { recursive: true });
   await writeFile(resolve(output, route, 'index.html'), html);
 }

@@ -20,7 +20,7 @@ Actions → Publish portfolio → Run workflow, with `main` selected.
 6. Upload only `dist/portfolio`, then deploy it to the `github-pages` environment.
 
 The output preserves `/work/`, `/studio/`, `/photography/`, `/paintings/`,
-`/about/`, `/design-system/`, `/wishlist/`, and the legacy bakery, baking, and
+`/about/`, `/design-system/`, `/loop/`, `/wishlist/`, and the legacy bakery, baking, and
 invitation pages. Source files, dependencies, and unrelated local staged files
 are not part of the published artifact.
 

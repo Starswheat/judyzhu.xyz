@@ -59,7 +59,26 @@ export const elsewhere = [
 export const projects = [
   { id: 'bakery', title: 'Bakery', href: '/bakery.html', source: 'https://github.com/Starswheat/bakery.judyzhu.xyz' },
   { id: 'wishlist', title: 'Wishlist', href: import.meta.env.DEV ? 'http://127.0.0.1:4174/' : 'https://wishlist.judyzhu.xyz/', source: 'https://github.com/Starswheat/wishlist.judyzhu.xyz' },
+  { id: 'loop', title: 'Loop', href: '/loop/', source: 'https://github.com/Starswheat/judyzhu.xyz/tree/main/src/audio' },
 ] as const;
+
+export const loop = {
+  title: 'Eight beats of click, hum, crackle and silence.',
+  score: 'An editable eight-beat loop, starting at the top and running clockwise',
+  play: 'Play',
+  pause: 'Pause',
+  starting: 'Starting…',
+  reset: 'Reset',
+  tempo: 'Tempo',
+  bpm: 'BPM',
+  beat: 'Beat',
+  edit: 'Edit beat',
+  close: 'Close sound choices',
+  source: 'Source on GitHub',
+  sourceUrl: 'https://github.com/Starswheat/judyzhu.xyz/tree/main/src/audio',
+  audioError: 'Sound could not start. Press Play to try again.',
+  sounds: { click: 'Click', hum: 'Hum', crackle: 'Crackle', silence: 'Silence' },
+} as const;
 
 export const paintings = [
   { title: 'Garden by water', image: garden, alt: 'Oil painting of red roofed houses, flowers, and islands beside blue water' },

@@ -26,6 +26,7 @@ The design system reads computed CSS tokens and refreshes on theme or viewport c
 | URL | Screen or source |
 | --- | --- |
 | `/` | Work |
+| `/loop/` | Editable eight-beat circular sequencer |
 | `/paintings/` | Paintings and image viewer |
 | `/about/` | Biography and reading |
 | `/design-system/` | Live tokens and design rules |
@@ -35,6 +36,12 @@ The design system reads computed CSS tokens and refreshes on theme or viewport c
 | `/bakery.html`, `/baking.html`, `/m/…` | Preserved static pages |
 
 New portfolio routes need entries in both `src/App.tsx` and `scripts/prepare-portfolio.mjs`. The latter writes an HTML entry for direct visits on a static host.
+
+## Loop
+
+Loop preserves the supplied circle and default click, crackle, held hum, and silence pattern. Select a numbered beat to choose a sound; tempo ranges from 40 to 180 BPM, with two steps per quarter note. Adjacent hum steps sustain together. Reset restores the original pattern and 107 BPM. Patterns last for the current visit.
+
+`src/audio/loop.ts` synthesizes the sounds locally with Web Audio and schedules them against the audio clock. Playback begins only after interaction and stops when the page is hidden or left. `src/pages/Loop.tsx` draws the same pattern and provides keyboard-accessible controls. There are no audio downloads or microphone permissions. The supplied Work thumbnail is in `ProjectPlates.tsx`; Loop is hosted on this site's `/loop/` route.
 
 ## Static files and legacy pages
 
