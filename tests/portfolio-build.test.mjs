@@ -45,6 +45,14 @@ test('static pages and assets retain their bytes and public URLs', () => {
   }
 });
 
+test('Cognition Lab keeps its independent static entry and relative assets', () => {
+  const demo = readFileSync(join(output, 'cognition-lab/index.html'), 'utf8');
+  assert.notEqual(demo, readFileSync(join(output, 'index.html'), 'utf8'));
+  assert.match(demo, /src=["']\.\/assets\/[^"'\s]+\.js["']/);
+  assert.doesNotMatch(demo, /(?:src|href)=["']\/(?:src|assets)\//);
+  assert.doesNotMatch(demo, /src=["'][^"']+\.tsx["']/);
+});
+
 test('local HTML, CSS and bundled image references resolve within the published site', () => {
   for (const file of files) {
     const path = relative(output, file).replaceAll('\\', '/');

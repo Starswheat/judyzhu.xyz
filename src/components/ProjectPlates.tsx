@@ -2,9 +2,11 @@
 // reveal, a line drawing seen through it, and a single gold seal.
 // The first two subjects are 星 and 颖: a star to wish on, and an ear of wheat.
 // The third is a pocket score: eight beats of click, hum, crackle and silence.
+// The fourth studies two paths through the same space: observe, adjust, try again.
 const VIEW = { viewBox: '0 0 600 400', preserveAspectRatio: 'xMidYMid slice', 'aria-hidden': true, focusable: false } as const;
 const HEXAGON = '496,196 428,313.8 292,313.8 224,196 292,78.2 428,78.2';
 const OCTAGON = '478.3,245 409,314.3 311,314.3 241.7,245 241.7,147 311,77.7 409,77.7 478.3,147';
+const ARCH = 'M240 324V184C240 124 300 91 360 64C420 91 480 124 480 184V324Z';
 const TICKS = [[360, 122, 360, 108], [412.3, 143.7, 422.2, 133.8], [434, 196, 448, 196], [412.3, 248.3, 422.2, 258.2], [360, 270, 360, 284], [307.7, 248.3, 297.8, 258.2], [286, 196, 272, 196], [307.7, 143.7, 297.8, 133.8]] as const;
 const CLICKS = [[416.6, 252.6], [280, 196]] as const;
 const CRACKLE = [[445.8, 202], [440.8, 210.2], [434, 217.2], [427.2, 224.5], [429.1, 234.3], [421.8, 239.3], [444.3, 215.5], [431.2, 240.5]] as const;
@@ -78,5 +80,27 @@ export function LoopPlate() {
       <circle className="plate-seal" cx="360" cy="116" r="6.5" />
     </g>
     <polygon className="plate-edge" points={OCTAGON} />
+  </svg>;
+}
+
+// A pointed-arch window. Two paths meet at one observed moment in gold.
+export function CognitionPlate() {
+  return <svg className="plate" {...VIEW}>
+    <defs><WallLight id="plate-cognition-light" /><clipPath id="plate-cognition-gate"><path d={ARCH} /></clipPath></defs>
+    <rect width="600" height="400" fill="url(#plate-cognition-light)" />
+    <path className="plate-reveal" d={ARCH} />
+    <g clipPath="url(#plate-cognition-gate)">
+      <path className="plate-opening" d={ARCH} transform="translate(8 8)" />
+      <path className="plate-thread" d="M270 277H450M270 237H450M270 197H450M270 157H450" />
+      <circle className="plate-thread" cx="357" cy="220" r="27" />
+      <circle className="plate-thread" cx="357" cy="220" r="40" />
+      <path className="plate-thread" d="M292 285C314 269 315 232 340 222S396 214 397 145" strokeDasharray="3 7" />
+      <path className="plate-line" d="M292 285C323 295 397 286 417 248S439 178 397 145" />
+      <circle className="plate-grain" cx="292" cy="285" r="4.5" />
+      <circle className="plate-dot" cx="421" cy="239" r="2.4" />
+      <circle className="plate-thread" cx="397" cy="145" r="15" />
+      <circle className="plate-seal" cx="397" cy="145" r="6.5" />
+    </g>
+    <path className="plate-edge" d={ARCH} />
   </svg>;
 }

@@ -27,6 +27,7 @@ The design system reads computed CSS tokens and refreshes on theme or viewport c
 | --- | --- |
 | `/` | Work |
 | `/loop/` | Editable eight-beat circular sequencer |
+| `/cognition-lab/` | Independent Cognition Lab demo, using synthetic matches |
 | `/paintings/` | Paintings and image viewer |
 | `/about/` | Biography and reading |
 | `/design-system/` | Live tokens and design rules |
@@ -36,6 +37,8 @@ The design system reads computed CSS tokens and refreshes on theme or viewport c
 | `/bakery.html`, `/baking.html`, `/m/…` | Preserved static pages |
 
 New portfolio routes need entries in both `src/App.tsx` and `scripts/prepare-portfolio.mjs`. The latter writes an HTML entry for direct visits on a static host.
+
+Cognition Lab is an independent static application, not a portfolio route. Its committed build lives in `public/cognition-lab/`, which Vite copies and serves as described below. Its internal navigation uses URL hashes, so it needs no additional portfolio route entries. See [Cognition Lab maintenance](cognition-lab.md) for the private source and demo refresh procedure.
 
 ## Loop
 

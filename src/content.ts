@@ -60,7 +60,10 @@ export const projects = [
   { id: 'bakery', title: 'Bakery', href: '/bakery.html', source: 'https://github.com/Starswheat/bakery.judyzhu.xyz' },
   { id: 'wishlist', title: 'Wishlist', href: import.meta.env.DEV ? 'http://127.0.0.1:4174/' : 'https://wishlist.judyzhu.xyz/', source: 'https://github.com/Starswheat/wishlist.judyzhu.xyz' },
   { id: 'loop', title: 'Loop', href: '/loop/', source: 'https://github.com/Starswheat/judyzhu.xyz/tree/main/src/audio' },
+  { id: 'cognition', title: 'Cognition Lab', href: '/cognition-lab/', source: null },
 ] as const;
+
+export const projectLinks = { source: 'Source on GitHub' };
 
 export const loop = {
   title: 'Eight beats of click, hum, crackle and silence.',
