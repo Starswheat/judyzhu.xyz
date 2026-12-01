@@ -1,6 +1,6 @@
 # Cognition Lab demo
 
-Cognition Lab is developed in the independent, private `Starswheat/cognition-lab` repository. The portfolio contains only a compiled, public demonstration in `public/cognition-lab/`. Work links to `/cognition-lab/`; it does not expose a GitHub source link for this private project.
+Cognition Lab is developed in the independent, private [Starswheat/cognition-lab](https://github.com/Starswheat/cognition-lab) repository. The portfolio contains only a compiled, public demonstration in `public/cognition-lab/`. Work links to `/cognition-lab/` and includes the repository link; repository access still requires permission.
 
 The demo uses synthetic match fixtures. It has no Riot credentials, AI provider credentials, local match history, uploaded recordings, or backend. Keep the personal application's data and secrets in its private working environment. A private source repository does not make the JavaScript delivered by this public demo private.
 
