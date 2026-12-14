@@ -26,7 +26,7 @@ src/                   Portfolio application
   content.ts           Biography, projects, paintings, links, and other copy
   styles.css           Design tokens, themes, and styles
   theme.tsx            Theme state and persistence
-  pages/               Work, Paintings, About, and Design system
+  pages/               Things, Paintings, About, and Design system
   components/          Shared controls, project illustrations, and logo rotation
   assets/organizations/ Official organization logos
   assets/paintings/    Painting images and preparation materials

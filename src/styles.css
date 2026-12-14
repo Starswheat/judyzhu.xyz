@@ -89,7 +89,7 @@ main { flex: 1; padding: var(--space-16) 0 var(--space-24); outline: none; }
 .link { text-decoration: underline; text-decoration-color: var(--color-muted); text-underline-offset: 3px; }
 .link:hover { text-decoration-color: var(--color-ink); }
 
-/* Work */
+/* Things */
 .projects, .paintings { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-6); }
 .projects li { position: relative; }
 .project, .painting { display: block; width: 100%; text-align: left; }

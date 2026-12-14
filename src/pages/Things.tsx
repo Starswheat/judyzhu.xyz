@@ -4,7 +4,7 @@ import { projectLinks, projects, site } from '../content';
 
 const plates = { bakery: <BakeryPlate />, wishlist: <WishlistPlate />, loop: <LoopPlate />, cognition: <CognitionPlate /> };
 
-export default function Work() {
+export default function Things() {
   return <>
     <h1>{site.intro}</h1>
     <ul className="projects">

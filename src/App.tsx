@@ -5,14 +5,15 @@ import ThemeToggle from './components/ThemeToggle';
 import About from './pages/About';
 import DesignSystem from './pages/DesignSystem';
 import Paintings from './pages/Paintings';
-import Work from './pages/Work';
+import Things from './pages/Things';
 import Loop from './pages/Loop';
 
 // Every path the site answers to. Older paths stay as aliases so no link breaks.
 // The build writes a static entry for each one in scripts/prepare-portfolio.mjs.
 const routes = [
-  { path: '/', screen: 'Work', element: <Work /> },
-  { path: '/work', screen: 'Work', element: <Work /> },
+  { path: '/', screen: site.homeTitle, element: <Things /> },
+  { path: '/things', screen: site.homeTitle, element: <Things /> },
+  { path: '/work', screen: site.homeTitle, element: <Things /> },
   { path: '/loop', screen: 'Loop', element: <Loop /> },
   { path: '/paintings', screen: 'Paintings', element: <Paintings /> },
   { path: '/studio', screen: 'Paintings', element: <Paintings /> },
@@ -20,7 +21,7 @@ const routes = [
   { path: '/about', screen: 'About', element: <About /> },
   { path: '/design-system', screen: 'Design system', element: <DesignSystem /> },
 ];
-const nav = [['Work', '/'], ['Paintings', '/paintings'], ['About', '/about']] as const;
+const nav = [[site.homeTitle, '/'], ['Paintings', '/paintings'], ['About', '/about']] as const;
 
 function NotFound() {
   return <><h1>Page not found</h1><p><Link className="link" to="/">Home</Link></p></>;
@@ -32,7 +33,7 @@ export default function App() {
   const screen = routes.find(route => route.path === path)?.screen ?? 'Page not found';
 
   useEffect(() => {
-    document.title = screen === 'Work' ? site.name : `${screen} · ${site.name}`;
+    document.title = `${screen} · ${site.name}`;
     if (location.hash) requestAnimationFrame(() => document.getElementById(location.hash.slice(1))?.scrollIntoView());
     else window.scrollTo(0, 0);
   }, [location, screen]);

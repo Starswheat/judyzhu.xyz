@@ -16,7 +16,8 @@ import casLogo from './assets/organizations/chinese-academy-of-sciences.png';
 export const site = {
   name: 'Judy Xingying Zhu',
   nameZh: '朱星颖',
-  intro: 'I’m a data analyst at Tive in Boston.',
+  homeTitle: 'Things',
+  intro: 'I’m a data engineer at Meta in Menlo Park.',
   source: 'https://github.com/Starswheat/judyzhu.xyz',
 };
 
@@ -94,7 +95,7 @@ export const paintings = [
 ];
 
 export const about = {
-  intro: 'I’m a data analyst at Tive in Boston, where I build the pipelines and models that underpin our supply chain analytics. Recent work spans churn prediction, cellular dead-zone mapping, and evals for AI agents. I studied Data Theory at UCLA and graduated in 2025.',
+  intro: `${site.intro} As a data analyst at Tive in Boston, I built pipelines and models for supply chain analytics. My work there included predicting churn, mapping cellular dead zones, and evaluating AI agents. I studied Data Theory at UCLA and graduated in 2025.`,
   experience: 'Before Tive, I worked in enterprise marketing at Estée Lauder Companies and in biotech investment banking at Huatai International. Earlier still, I handled copyright and licensing for music demos at Avex Music Group, automated manufacturing data workflows at Bosch, and researched autism spectrum disorder at the Chinese Academy of Sciences.',
   personal: [
     'Raised in Suzhou, China, and San Jose, California, I’ve been flying internationally in economy since I was twelve, long enough that I’m pretty sure I’ve evolved past jet lag. I speak Mandarin, Shanghainese, Japanese, and English.',

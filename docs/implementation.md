@@ -25,13 +25,13 @@ The design system reads computed CSS tokens and refreshes on theme or viewport c
 
 | URL | Screen or source |
 | --- | --- |
-| `/` | Work |
+| `/` | Things |
 | `/loop/` | Editable eight-beat circular sequencer |
 | `/cognition-lab/` | Independent Cognition Lab demo, using synthetic matches |
 | `/paintings/` | Paintings and image viewer |
 | `/about/` | Biography and reading |
 | `/design-system/` | Live tokens and design rules |
-| `/work/` | Work alias |
+| `/things/`, `/work/` | Things aliases |
 | `/studio/`, `/photography/` | Paintings aliases |
 | `/wishlist/` | Built client from the independent wishlist repository |
 | `/bakery.html`, `/baking.html`, `/m/…` | Preserved static pages |
@@ -44,7 +44,7 @@ Cognition Lab is an independent static application, not a portfolio route. Its c
 
 Loop preserves the supplied circle and default click, crackle, held hum, and silence pattern. Select a numbered beat to choose a sound; tempo ranges from 40 to 180 BPM, with two steps per quarter note. Adjacent hum steps sustain together. Reset restores the original pattern and 107 BPM. Patterns last for the current visit.
 
-`src/audio/loop.ts` synthesizes the sounds locally with Web Audio and schedules them against the audio clock. Playback begins only after interaction and stops when the page is hidden or left. `src/pages/Loop.tsx` draws the same pattern and provides keyboard-accessible controls. There are no audio downloads or microphone permissions. The supplied Work thumbnail is in `ProjectPlates.tsx`; Loop is hosted on this site's `/loop/` route.
+`src/audio/loop.ts` synthesizes the sounds locally with Web Audio and schedules them against the audio clock. Playback begins only after interaction and stops when the page is hidden or left. `src/pages/Loop.tsx` draws the same pattern and provides keyboard-accessible controls. There are no audio downloads or microphone permissions. The Loop thumbnail on Things is in `ProjectPlates.tsx`. Loop is hosted at `/loop/`.
 
 ## Static files and legacy pages
 
