@@ -97,7 +97,7 @@ export const paintings = [
 
 export const about = {
   intro: `${site.intro} I graduated from UCLA in 2025 with a degree in Data Theory.`,
-  experience: 'Before Meta, I worked in supply chain analytics at Tive, enterprise marketing at the Estée Lauder Companies, and biotech investment banking at Huatai International. I’ve also handled music licensing at Avex, automated data workflows at Bosch, and researched autism at the Chinese Academy of Sciences.',
+  experience: 'Before Meta, I worked in data safety evals at Tive, enterprise marketing at the Estée Lauder Companies, and biotech investment banking at Huatai International. I’ve also handled music licensing at Avex, automated data workflows at Bosch, and researched autism at the Chinese Academy of Sciences.',
   personal: [
     'Raised in Suzhou, China, and San Jose, California, I’ve been flying internationally in economy since I was twelve, long enough that I’m pretty sure I’ve evolved past jet lag. I speak Mandarin, Shanghainese, Japanese, and English.',
     'I love chic designs, though my mind still lingers in a 16th-century Suzhou garden, and my palate is shaped by the same forces: terroir and the seasons. Somehow I’m in Beli’s top 1% worldwide. I took a baking course at Le Cordon Bleu, then burned it all off at HYROX Singles.',
