@@ -18,7 +18,7 @@ export const site = {
   name: 'Judy Xingying Zhu',
   nameZh: '朱星颖',
   homeTitle: 'Things',
-  intro: 'Hi, I’m a data engineer at Meta MPK',
+  intro: 'Hi :) Judy is now at Meta',
   source: 'https://github.com/Starswheat/judyzhu.xyz',
 };
 
