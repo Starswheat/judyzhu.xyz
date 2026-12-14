@@ -18,7 +18,7 @@ export const site = {
   name: 'Judy Xingying Zhu',
   nameZh: '朱星颖',
   homeTitle: 'Things',
-  intro: 'I’m a data engineer at Meta in Menlo Park.',
+  intro: 'Hi, I’m a data engineer at Meta MPK',
   source: 'https://github.com/Starswheat/judyzhu.xyz',
 };
 
@@ -96,7 +96,7 @@ export const paintings = [
 ];
 
 export const about = {
-  intro: `${site.intro} I graduated from UCLA in 2025 with a degree in Data Theory.`,
+  intro: 'I’m a data engineer at Meta in Menlo Park. I graduated from UCLA in 2025 with a degree in Data Theory.',
   experience: 'Before Meta, I worked in data safety evals at Tive, enterprise marketing at the Estée Lauder Companies, and biotech investment banking at Huatai International. I’ve also handled music licensing at Avex, automated data workflows at Bosch, and researched autism at the Chinese Academy of Sciences.',
   personal: [
     'Raised in Suzhou, China, and San Jose, California, I’ve been flying internationally in economy since I was twelve, long enough that I’m pretty sure I’ve evolved past jet lag. I speak Mandarin, Shanghainese, Japanese, and English.',
