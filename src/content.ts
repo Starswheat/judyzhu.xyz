@@ -6,6 +6,7 @@ import sunflower from './assets/paintings/sunflower-blue-scan.jpg';
 import balloons from './assets/paintings/balloon-sky-scan.jpg';
 import horse from './assets/paintings/white-horse-scan.jpg';
 import pink from './assets/paintings/pink-currents-scan.jpg';
+import metaLogo from './assets/organizations/meta.svg';
 import tiveLogo from './assets/organizations/tive.svg';
 import elcLogo from './assets/organizations/estee-lauder-companies.png';
 import huataiLogo from './assets/organizations/huatai-international.png';
@@ -95,8 +96,8 @@ export const paintings = [
 ];
 
 export const about = {
-  intro: `${site.intro} As a data analyst at Tive in Boston, I built pipelines and models for supply chain analytics. My work there included predicting churn, mapping cellular dead zones, and evaluating AI agents. I studied Data Theory at UCLA and graduated in 2025.`,
-  experience: 'Before Tive, I worked in enterprise marketing at Estée Lauder Companies and in biotech investment banking at Huatai International. Earlier still, I handled copyright and licensing for music demos at Avex Music Group, automated manufacturing data workflows at Bosch, and researched autism spectrum disorder at the Chinese Academy of Sciences.',
+  intro: `${site.intro} I graduated from UCLA in 2025 with a degree in Data Theory.`,
+  experience: 'Before Meta, I worked in supply chain analytics at Tive, enterprise marketing at the Estée Lauder Companies, and biotech investment banking at Huatai International. I’ve also handled music licensing at Avex, automated data workflows at Bosch, and researched autism at the Chinese Academy of Sciences.',
   personal: [
     'Raised in Suzhou, China, and San Jose, California, I’ve been flying internationally in economy since I was twelve, long enough that I’m pretty sure I’ve evolved past jet lag. I speak Mandarin, Shanghainese, Japanese, and English.',
     'I love chic designs, though my mind still lingers in a 16th-century Suzhou garden, and my palate is shaped by the same forces: terroir and the seasons. Somehow I’m in Beli’s top 1% worldwide. I took a baking course at Le Cordon Bleu, then burned it all off at HYROX Singles.',
@@ -114,6 +115,7 @@ export const organizationRotation = {
   pause: 'Pause logo rotation',
   resume: 'Resume logo rotation',
   organizations: [
+    { name: 'Meta', logo: metaLogo, style: 'meta', href: 'https://www.meta.com/about/' },
     { name: 'Tive', logo: tiveLogo, style: 'tive', href: 'https://tive.ai/' },
     { name: 'Estée Lauder Companies', logo: elcLogo, style: 'elc', href: 'https://www.elcompanies.com/en/' },
     { name: 'Huatai International', logo: huataiLogo, style: 'huatai', href: 'https://www.htsc.com.hk/en' },

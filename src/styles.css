@@ -162,6 +162,7 @@ main { flex: 1; padding: var(--space-16) 0 var(--space-24); outline: none; }
 .organization-logo a:focus-visible { outline-offset: calc(var(--space-1) * -1); }
 .organization-logo img { width: 100%; max-height: 100%; object-fit: contain; filter: var(--logo-filter); opacity: var(--logo-opacity); }
 .organization-logo a:hover img, .organization-logo a:focus-visible img { opacity: 1; }
+.organization-logo--meta { width: calc(var(--space-16) * 2); }
 .organization-logo--tive { width: calc(var(--space-8) + var(--space-12)); }
 .organization-logo--avex { width: var(--space-24); }
 .organization-logo--elc { width: calc(var(--space-16) * 2); height: var(--space-16); }
@@ -175,7 +176,7 @@ main { flex: 1; padding: var(--space-16) 0 var(--space-24); outline: none; }
   .organization-group, .organization-group[aria-hidden='true'] { display: flex; flex: none; flex-wrap: nowrap; gap: var(--space-12); padding-right: var(--space-12); }
   .organization-toggle { display: grid; flex: none; }
   .organization-rotation[data-paused='true'] .organization-track,
-  .organization-rotation:focus-within .organization-track,
+  .organization-window:focus-within .organization-track,
   .organization-window:hover .organization-track { animation-play-state: paused; }
   /* Give keyboard users a still, fully visible set of links. */
   .organization-window:has(a:focus-visible) { overflow: visible; }
@@ -185,7 +186,8 @@ main { flex: 1; padding: var(--space-16) 0 var(--space-24); outline: none; }
 }
 
 @keyframes organization-loop {
-  to { transform: translateX(-50%); }
+  from { transform: translateX(var(--space-12)); }
+  to { transform: translateX(calc(var(--space-12) - 50%)); }
 }
 
 /* About and design system: rows */
