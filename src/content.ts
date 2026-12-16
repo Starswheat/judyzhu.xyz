@@ -97,7 +97,7 @@ export const paintings = [
 
 export const about = {
   intro: 'I’m a data engineer at Meta in Menlo Park. I graduated from UCLA in 2025 with a degree in Data Theory.',
-  experience: 'Before Meta, I evaluated agent safety at a startup in Boston. I’ve also worked across marketing, manufacturing, and entertainment at Estée Lauder, Bosch, and Avex.',
+  experience: 'Before Meta, I evaluated agent safety at a startup in Boston. I’ve also worked across marketing, manufacturing, and entertainment at Estée Lauder, Bosch, and Avex. I fell in love with neuroscience in high school, when I studied autism at the Chinese Academy of Sciences. I later traded the lab for investment banking. Over two consecutive summers at Huatai International in Hong Kong, I learned about cross-border deals involving RMB, USD, and HKD.',
   personal: [
     'Raised in Suzhou, China, and San Jose, California, I’ve been flying internationally in economy since I was twelve, long enough that I’m pretty sure I’ve evolved past jet lag. I speak Mandarin, Shanghainese, Japanese, and English.',
     'I love chic designs, though my mind still lingers in a 16th-century Suzhou garden, and my palate is shaped by the same forces: terroir and the seasons. Somehow I’m in Beli’s top 1% worldwide. I took a baking course at Le Cordon Bleu, then burned it all off at HYROX Singles.',
